@@ -4,13 +4,13 @@
 - [ ] @nino Implement "one bridge per number"
   - [x] @nino in-mem cache
   - [ ] @nino using actual db
-- [ ] @sonia salmon .go implementation check - [a wiki page](https://github.com/ninofiliu/gettor-bot/wiki/Implementation-of-salmon-(Go))
+- [x] @sonia salmon .go implementation check - [a wiki page](https://github.com/ninofiliu/gettor-bot/wiki/Implementation-of-salmon-(Go))
 - [x] @sonia check if there's a way to check number registration date on Signal - [our wiki page on that matter](https://github.com/ninofiliu/gettor-bot/wiki/User-registration-date-and-time-in-Signal)
 
-- [ ] @sonia check out code architecture, repeat everything locally with a new user
+- [ ] @sonia check out code architecture, repeat everything locally with a newly registered user
 - [ ] @? test bridge enumeration with this online numbers api (https://onlinesim.ru/docs/api/en/_info) 
 
-- [ ] @all join tor dev room: #tor-dev:matrix.org, ppl: ggus, meskio, rhatto
+- [x] @all join tor dev room: #tor-dev:matrix.org, ppl: ggus, meskio, rhatto
 > * [x] @sonia 
 > * [x] @nino
 
@@ -18,7 +18,26 @@
 ### Sunday May 22 2022
 
 - [ ] @? i18n
+
 - [ ] @? l10n
+
 - [ ] @sonia [readme](https://github.com/ninofiliu/gettor-bot) update - raw socket installation guide
+
 - [ ] @sonia WA check
+
+- [ ] @sonia Commands translation
+
+- [ ] @? Language support
+
+> - [ ] add a "lang" to the users db (not created yet btw)
+> - [ ] add a "list_langs" and "chose_lang" commands
+> - [ ] on subsequent messages, translate the command
+> - [ ] on unknown command, prints help text in all langs
+> - [ ] on "help" command, prints help text in current lang
+
+
+
+
+
+
 - [ ] @sonia Presentation
