@@ -2,6 +2,7 @@
 
 - [x] @nino Make a scream bot
 - [ ] @nino Implement "one bridge per number"
+- [ ] @sonia salmon .go implementation check
 
 - [ ] @all join tor dev room:
 > * [x] @sonia 
