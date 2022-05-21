@@ -16,26 +16,15 @@
 ### Sunday May 22 2022
 
 - [ ] @? i18n
-
 - [ ] @? l10n
-
 - [ ] @sonia [readme](https://github.com/ninofiliu/gettor-bot) update - raw socket installation guide
-
 - [ ] @sonia WA check
-
 - [ ] @sonia Commands translation
-
 - [ ] @? Language support
-
-> - [ ] add a "lang" to the users db (not created yet btw)
-> - [ ] add a "list_langs" and "chose_lang" commands
-> - [ ] on subsequent messages, translate the command
-> - [ ] on unknown command, prints help text in all langs
-> - [ ] on "help" command, prints help text in current lang
-
-
-
-
-
-
+  - [ ] add a "lang" to the users db (not created yet btw)
+  - [ ] add a "list_langs" and "chose_lang" commands
+  - [ ] on subsequent messages, translate the command
+  - [ ] on unknown command, prints help text in all langs
+  - [ ] on "help" command, prints help text in current lang
+- [ ] @? refactor so as to use a data structure that will prevent the reveal of username - bridge mapping, even in the case of DB leak
 - [ ] @sonia Presentation
