@@ -1,2 +1,2 @@
-# What methods should been implemented to prevent an adversarial?
+# What methods should be implemented to prevent an adversarial?
 
