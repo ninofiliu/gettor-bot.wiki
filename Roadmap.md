@@ -6,7 +6,7 @@
 - [x] @sonia check if there's a way to check number registration date on Signal - [our wiki page on that matter](https://github.com/ninofiliu/gettor-bot/wiki/User-registration-date-and-time-in-Signal)
 
 - [ ] @sonia check out code architecture, repeat everything locally with a newly registered user
-- [ ] @? test bridge enumeration with this online numbers api (https://onlinesim.ru/docs/api/en/_info) 
+- [ ] @? if needed, [use this](https://onlinesim.ru/docs/api/en/_info) 
 
 - [x] @all join tor dev room: #tor-dev:matrix.org, ppl: ggus, meskio, rhatto
 > * [x] @sonia 
