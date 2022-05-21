@@ -3,7 +3,7 @@
 - [x] @nino Make a scream bot
 - [ ] @nino Implement "one bridge per number"
 - [ ] @sonia salmon .go implementation check (https://gitlab.torproject.org/tpo/anti-censorship/rdsys/-/tree/main/pkg/usecases/distributors/salmon)
-- [ ] @sonia check if there's a way to check number registration date on Signal 
+- [x] @sonia check if there's a way to check number registration date on Signal - [our wiki page on that matter](https://github.com/ninofiliu/gettor-bot/wiki/User-registration-date-and-time-in-Signal)
 
 - [ ] @? test bridge enumeration with this online numbers api (https://onlinesim.ru/docs/api/en/_info) 
 
