@@ -7,6 +7,7 @@
 - [ ] @sonia salmon .go implementation check - [a wiki page](https://github.com/ninofiliu/gettor-bot/wiki/Implementation-of-salmon-(Go))
 - [x] @sonia check if there's a way to check number registration date on Signal - [our wiki page on that matter](https://github.com/ninofiliu/gettor-bot/wiki/User-registration-date-and-time-in-Signal)
 
+- [ ] @sonia check out code architecture, repeat everything locally with a new user
 - [ ] @? test bridge enumeration with this online numbers api (https://onlinesim.ru/docs/api/en/_info) 
 
 - [ ] @all join tor dev room: #tor-dev:matrix.org, ppl: ggus, meskio, rhatto
@@ -18,5 +19,6 @@
 
 - [ ] @? i18n
 - [ ] @? l10n
+- [ ] @sonia [readme](https://github.com/ninofiliu/gettor-bot) update - raw socket installation guide
 - [ ] @sonia WA check
 - [ ] @sonia Presentation
