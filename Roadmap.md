@@ -6,7 +6,7 @@
 
 - [ ] @all join tor dev room: #tor-dev:matrix.org, ppl: ggus, meskio, rhatto
 > * [x] @sonia 
-> * [ ] @nino
+> * [x] @nino
 
 
 ### Sunday May 22 2022
