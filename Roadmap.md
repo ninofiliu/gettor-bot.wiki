@@ -2,6 +2,8 @@
 
 - [x] @nino Make a scream bot
 - [ ] @nino Implement "one bridge per number"
+  - [x] @nino in-mem cache
+  - [ ] @nino using actual db
 - [ ] @sonia salmon .go implementation check - [a wiki page](https://github.com/ninofiliu/gettor-bot/wiki/Implementation-of-salmon-(Go))
 - [x] @sonia check if there's a way to check number registration date on Signal - [our wiki page on that matter](https://github.com/ninofiliu/gettor-bot/wiki/User-registration-date-and-time-in-Signal)
 
