@@ -16,5 +16,7 @@
 
 ### Sunday May 22 2022
 
+- [ ] @? i18n
+- [ ] @? l10n
 - [ ] @sonia WA check
 - [ ] @sonia Presentation
