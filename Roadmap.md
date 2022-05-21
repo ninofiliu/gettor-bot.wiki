@@ -1,0 +1,2 @@
+- [x] @nino Make a scream bot
+- [ ] @? Implement "one bridge per number"
