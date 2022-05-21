@@ -1,2 +1,14 @@
+### Saturday May 21 2022
+
 - [x] @nino Make a scream bot
 - [ ] @? Implement "one bridge per number"
+
+- [] @all join tor dev room
+* [x] @sonia 
+* [] @nino
+
+
+## Sunday May 22 2022
+
+- [ ] @sonia WA check
+- [ ] @sonia Presentation
