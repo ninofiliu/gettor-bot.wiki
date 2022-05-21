@@ -4,7 +4,7 @@
 - [ ] @nino Implement "one bridge per number"
 - [ ] @sonia salmon .go implementation check
 
-- [ ] @all join tor dev room:
+- [ ] @all join tor dev room: #tor-dev:matrix.org, ppl: ggus, meskio, rhatto
 > * [x] @sonia 
 > * [ ] @nino
 
