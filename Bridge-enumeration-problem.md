@@ -18,6 +18,10 @@ https://censorbib.nymity.ch/pdf/Douglas2016a.pdf
 
 3. **We should set a time limit for invitation tokens** - trusted user gets a unique token which can be used as an invitation for ONE PHONE NUMBER. Trusted user can get up to 3 tokens per (?) week. Apparently, we can't really check WHEN the user was registered, that's why I'm suggesting a simple limitation of given tokens.
 
-4. ** How do levels work? ** A promotion from level n to n+1 takes 2^(n+1) days, meaning that going from level 0 to level 6 (when u can give out tokens to ur pals) will take 2 months.
+4. **How do levels work?** A promotion from level n to n+1 takes 2^(n+1) days, meaning that going from level level 6 (when u can give out tokens to ur pals) will take 2 months. We can discuss if that's a reasonable amount of time or not really. :)
+
+5. **Salmon assigns faster servers to more trusted users** - I don't think we should do that tho, no great need.
+
+6. 
 
 
