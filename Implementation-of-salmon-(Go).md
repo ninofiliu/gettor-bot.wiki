@@ -45,12 +45,13 @@ func (s *SalmonDistributor) processDiff(diff *core.ResourceDiff) {
 }
 ```
 
-* Using invitation tokens for users
+* Using invitation tokens for users - however the amount of given tokens per trusted user should be monitored;
+* 
 
 ### Questions and suggestions
 
-1. How should we handle new proxies that are blocked already? _We have to find out, how can we know them beforehand and if possible, make a DB_
-2. We should set a time limit for invitation tokens - trusted user gets a unique token which can be used as an invitation for ONE PHONE NUMBER. Trusted user can get up to 3 tokens per (?) week. 
+1. How should we handle new proxies that are blocked already? _We have to find out, how can we know them beforehand and if possible, make a DB_; another suggestion [is here](https://gitlab.torproject.org/tpo/anti-censorship/rdsys/-/issues/112)
+2. We should set a time limit for invitation tokens - trusted user gets a unique token which can be used as an invitation for ONE PHONE NUMBER. Trusted user can get up to 3 tokens per (?) week. Token CANNOT be used if user has been registered earlier than 3 (?) days before.
 
 
 
