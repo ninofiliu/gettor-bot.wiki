@@ -1,4 +1,4 @@
-# Is it even possible?
+# Can we actually check it?
 
 So far I've been able to find [this service](https://github.com/signalapp/ContactDiscoveryService/) from Signal to check if a person has a Signal account.
 
