@@ -42,3 +42,4 @@
   - The lib doesn't depend on signal, only the "adapter", so we only have to code a whatsapp or telegram "adapter"
   - The DB can be shared
 - [ ] Log everything
+- [ ] Formally prove that the salmon-like anti-enumeration system is resilient against spies
