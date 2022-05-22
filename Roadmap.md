@@ -5,8 +5,8 @@
 - [x] @sonia salmon .go implementation check - [a wiki page](https://github.com/ninofiliu/gettor-bot/wiki/Implementation-of-salmon-(Go))
 - [x] @sonia check if there's a way to check number registration date on Signal - [our wiki page on that matter](https://github.com/ninofiliu/gettor-bot/wiki/User-registration-date-and-time-in-Signal)
 
-- [ ] @sonia check out code architecture, repeat everything locally with a newly registered user
-- [ ] @? if needed, [use this](https://onlinesim.ru/docs/api/en/_info) 
+- [x] @sonia check out code architecture, repeat everything locally with a newly registered user
+- [x] @? if needed, [use this](https://onlinesim.ru/docs/api/en/_info) 
 
 - [x] @all join tor dev room: #tor-dev:matrix.org, ppl: ggus, meskio, rhatto
 > * [x] @sonia 
@@ -17,14 +17,14 @@
 
 - [ ] @? i18n
 - [ ] @? l10n
-- [ ] @sonia [readme](https://github.com/ninofiliu/gettor-bot) update - raw socket installation guide
-- [ ] @sonia WA check
+- [x] @sonia [readme](https://github.com/ninofiliu/gettor-bot) update - raw socket installation guide
+- [x] @sonia WA check
 - [x] @sonia Commands translation
 - [x] @sonia Checkpoint form
-- [ ] @? Language support
+- [] @all Language support
   - [x] add a "lang" to the users db (not created yet btw)
   - [x] add a "list_langs" and "chose_lang" commands
-  - [ ] on subsequent messages, translate the command
+  - [x] on subsequent messages, translate the command
   - [x] ?on unknown command, prints help text in all langs
   - [x] on "help" command, prints help text in current lang
 - [ ] @? refactor so as to use a data structure that will prevent the reveal of username - bridge mapping, even in the case of DB leak
@@ -39,7 +39,7 @@
 - [ ] Clean the code
   - Use an ORM
 - [ ] Use the bot core lib to make bots on other platforms
-  - The lib doesn't depend on signal, only the "adapter", so we only have to code a whatsapp or telegram "adapter"
+  - The lib doesn't depend on signal, only the "adapter", so we only have to code a whatsapp "adapter"
   - The DB can be shared
 - [ ] Log everything
 - [ ] Formally prove the efficiency of the implemented algorithm
