@@ -30,7 +30,7 @@
 - [ ] @? refactor so as to use a data structure that will prevent the reveal of username - bridge mapping, even in the case of DB leak
 - [ ] @sonia Presentation
 
-### Nice to have, but won't be able to do it
+### Future plans
 
 - [ ] Make all error and success messages the same so that the bot is harder to be reverse-engineered
 - [ ] Add a random sleep so that the bot is not subject to timing attacks, which could be used to reverse-engineer the bot algorithm, or localize the bot server
